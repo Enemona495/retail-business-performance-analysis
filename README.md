@@ -42,6 +42,10 @@ Cooking Gas Burner was the highest revenue-generating product, while Kano was th
 - Management report: Contains findings, business insights and recommendations.
 - Dashboard preview: Visual summary of business performance.
 
+## Dashboard Preview
+
+![Retail Business Performance Dashboard](dashboard-preview.png)
+
 ## Author
 Data Analytics Learner
 
